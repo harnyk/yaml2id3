@@ -1,0 +1,19 @@
+[project]
+name = "yaml2id3"
+version = "0.1.0"
+description = "Write ID3 tags to MP3s using a multi-target YAML file"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "mutagen>=1.47.0",
+    "pyyaml>=6.0.2",
+]
+
+[project.scripts]
+yaml2id3 = "main:main"
+
+[tool.uv]
+package = true
+
+# [tool.setuptools]
+# py-modules = ["flp2mp3_tags"]
